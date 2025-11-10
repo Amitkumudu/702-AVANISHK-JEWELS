@@ -1,0 +1,492 @@
+C:\passion\Invoice\avanishk\invoice\obj\Release\invoice.exe
+C:\passion\Invoice\avanishk\invoice\obj\Release\invoice.xml
+C:\passion\Invoice\avanishk\invoice\obj\Release\invoice.pdb
+C:\passion\Invoice\avanishk\invoice\bin\Release\invoice.exe.manifest
+C:\passion\Invoice\avanishk\invoice\bin\Release\invoice.application
+C:\passion\Invoice\avanishk\invoice\bin\Release\invoice.exe
+C:\passion\Invoice\avanishk\invoice\bin\Release\invoice.pdb
+C:\passion\Invoice\avanishk\invoice\bin\Release\invoice.xml
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\System.Web.Services.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\FlashControlV71.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\stdole.dll
+C:\passion\Invoice\avanishk\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\passion\Invoice\avanishk\invoice\obj\Release\invoice.Form1.resources
+C:\passion\Invoice\avanishk\invoice\obj\Release\invoice.Resources.resources
+C:\passion\Invoice\avanishk\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\passion\Invoice\avanishk\invoice\obj\Release\invoice.exe.manifest
+C:\passion\Invoice\avanishk\invoice\obj\Release\invoice.application
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\obj\Release\invoice.exe
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\obj\Release\invoice.xml
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\obj\Release\invoice.pdb
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\invoice.exe.manifest
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\invoice.application
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\invoice.exe
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\invoice.pdb
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\invoice.xml
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\FlashControlV71.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\stdole.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\obj\Release\invoice.Form1.resources
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\obj\Release\invoice.Resources.resources
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\obj\Release\invoice.exe.manifest
+C:\Users\USER\Desktop\ganesh\ganesh\invoice\avanishk\invoice\obj\Release\invoice.application
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\obj\Release\invoice.exe
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\obj\Release\invoice.xml
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\obj\Release\invoice.pdb
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\invoice.exe.manifest
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\invoice.application
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\invoice.exe
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\invoice.pdb
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\invoice.xml
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\FlashControlV71.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\stdole.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\obj\Release\invoice.Form1.resources
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\obj\Release\invoice.Resources.resources
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\obj\Release\invoice.exe.manifest
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\obj\Release\invoice.application
+D:\Invoice GST\Ganesh\invoice\AVJ\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\final gst invoices\AVJ\invoice\obj\Release\invoice.exe
+E:\final gst invoices\AVJ\invoice\obj\Release\invoice.xml
+E:\final gst invoices\AVJ\invoice\obj\Release\invoice.pdb
+E:\final gst invoices\AVJ\invoice\bin\Release\invoice.exe.manifest
+E:\final gst invoices\AVJ\invoice\bin\Release\invoice.application
+E:\final gst invoices\AVJ\invoice\bin\Release\invoice.exe
+E:\final gst invoices\AVJ\invoice\bin\Release\invoice.pdb
+E:\final gst invoices\AVJ\invoice\bin\Release\invoice.xml
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\FlashControlV71.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\stdole.dll
+E:\final gst invoices\AVJ\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\final gst invoices\AVJ\invoice\obj\Release\invoice.Form1.resources
+E:\final gst invoices\AVJ\invoice\obj\Release\invoice.Resources.resources
+E:\final gst invoices\AVJ\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\final gst invoices\AVJ\invoice\obj\Release\invoice.exe.manifest
+E:\final gst invoices\AVJ\invoice\obj\Release\invoice.application
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\obj\Release\invoice.exe
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\obj\Release\invoice.xml
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\obj\Release\invoice.pdb
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\invoice.exe.manifest
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\invoice.application
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\invoice.exe
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\invoice.pdb
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\invoice.xml
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\FlashControlV71.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\stdole.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\obj\Release\invoice.Form1.resources
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\obj\Release\invoice.Resources.resources
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\obj\Release\invoice.exe.manifest
+C:\Users\User\Desktop\new invoices\AVJ - Copy-gst\invoice\obj\Release\invoice.application
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\obj\Release\invoice.exe
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\obj\Release\invoice.xml
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\obj\Release\invoice.pdb
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\invoice.exe.manifest
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\invoice.application
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\invoice.exe
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\invoice.pdb
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\invoice.xml
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\FlashControlV71.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\stdole.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\obj\Release\invoice.Form1.resources
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\obj\Release\invoice.Resources.resources
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\obj\Release\invoice.exe.manifest
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ - Copy-gst\invoice\obj\Release\invoice.application
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\obj\Release\invoice.exe
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\obj\Release\invoice.xml
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\obj\Release\invoice.pdb
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\invoice.exe.manifest
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\invoice.application
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\invoice.exe
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\invoice.pdb
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\invoice.xml
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\FlashControlV71.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\stdole.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\obj\Release\invoice.Form1.resources
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\obj\Release\invoice.Resources.resources
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\obj\Release\invoice.exe.manifest
+C:\Users\manju\Desktop\OFFICE\new invoices i changed\GST INVOICES\New folder\AVJ -gst\invoice\obj\Release\invoice.application
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.exe
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.xml
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.pdb
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.exe.manifest
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.application
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.exe
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.pdb
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.xml
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\FlashControlV71.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\stdole.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.Form1.resources
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.Resources.resources
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.exe.manifest
+C:\Users\manju\Desktop\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.application
+E:\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.exe
+E:\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.xml
+E:\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.pdb
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.exe.manifest
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.application
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.exe
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.pdb
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.xml
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\FlashControlV71.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\stdole.dll
+E:\NEW invoice\AVJ -gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.Form1.resources
+E:\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.Resources.resources
+E:\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.exe.manifest
+E:\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.application
+E:\asterix files\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.exe
+E:\asterix files\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.xml
+E:\asterix files\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.pdb
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.exe.manifest
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.application
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.exe
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.pdb
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\invoice.xml
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\FlashControlV71.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\stdole.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+E:\asterix files\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+E:\asterix files\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.Form1.resources
+E:\asterix files\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.Resources.resources
+E:\asterix files\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+E:\asterix files\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.exe.manifest
+E:\asterix files\NEW invoice\AVJ -gst\invoice\obj\Release\invoice.application
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\obj\Release\invoice.exe
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\obj\Release\invoice.xml
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\obj\Release\invoice.pdb
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\invoice.exe.manifest
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\invoice.application
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\invoice.exe
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\invoice.pdb
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\invoice.xml
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\FlashControlV71.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\stdole.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\obj\Release\invoice.Form1.resources
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\obj\Release\invoice.Resources.resources
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\obj\Release\invoice.exe.manifest
+\\User1\server\MANUSHREE INVOICES\NEW invoice\AvanishkJ -gst\invoice\obj\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\invoice.exe
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\invoice.pdb
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\invoice.xml
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\FlashControlV71.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\stdole.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.Form1.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.Resources.resources
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.exe.manifest
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.application
+D:\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\invoice.application
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\invoice.exe
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\invoice.pdb
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\invoice.xml
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\FlashControlV71.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\stdole.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.Form1.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.Resources.resources
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.exe.manifest
+D:\D-Drive\A.SASI\SASI EDITED INVOICE sourcecode\NEW INVOICES\AvanishkJ -gst\invoice\obj\Release\invoice.application
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\invoice.exe.manifest
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\invoice.application
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\invoice.exe
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\invoice.pdb
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\invoice.xml
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\FlashControlV71.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\stdole.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\obj\Release\invoice.Form1.resources
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\obj\Release\invoice.Resources.resources
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\obj\Release\invoice.exe.manifest
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\obj\Release\invoice.application
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\obj\Release\invoice.exe
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\obj\Release\invoice.xml
+H:\NEW INVOICES\NEW INVOICES\702-AvanishkJ -gst\invoice\obj\Release\invoice.pdb
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\invoice.exe.config
+A:\customer invoice\702-AvanishkJ -gst\invoice\obj\Release\invoice.exe
+A:\customer invoice\702-AvanishkJ -gst\invoice\obj\Release\invoice.xml
+A:\customer invoice\702-AvanishkJ -gst\invoice\obj\Release\invoice.pdb
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\invoice.exe.manifest
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\invoice.application
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\invoice.exe
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\invoice.pdb
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\invoice.xml
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.CrystalReports.Engine.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportSource.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.Shared.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.Windows.Forms.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataDefModel.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ClientDoc.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Controllers.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommLayer.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.Prompting.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\FlashControlV71.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\CrystalDecisions.ReportAppServer.CommonControls.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\stdole.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\bin\Release\ShockwaveFlashObjects.dll
+A:\customer invoice\702-AvanishkJ -gst\invoice\obj\Release\invoice.vbprojResolveAssemblyReference.cache
+A:\customer invoice\702-AvanishkJ -gst\invoice\obj\Release\invoice.Form1.resources
+A:\customer invoice\702-AvanishkJ -gst\invoice\obj\Release\invoice.Resources.resources
+A:\customer invoice\702-AvanishkJ -gst\invoice\obj\Release\invoice.vbproj.GenerateResource.Cache
+A:\customer invoice\702-AvanishkJ -gst\invoice\obj\Release\invoice.exe.manifest
+A:\customer invoice\702-AvanishkJ -gst\invoice\obj\Release\invoice.application
